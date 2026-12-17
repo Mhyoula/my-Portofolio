@@ -52,7 +52,7 @@
     <img src="images/logo_Y.png" alt="Youla" class="logo img-fluid" style="max-height: 100px;">
 
     <h1> Salut, je suis<span class="highlight" > Marie Haby</span></h1>
-    <p class="intro">Étudiante en génie logiciel à l’Université d’Ottawa, passionnée par la création de Plateformes numériques modernes, accessibles et impactantes.</p>
+    <p class="intro">Je développe des interfaces web et mobiles et je contribue au développement côté serveur. À l’ANDE, j’ai travaillé sur des plateformes numériques et testé des parcours utilisateurs. Je poursuis mes études en génie logiciel (coop) à l’Université d’Ottawa.</p>
     <a href="#contact" class="cta-button">Envie de créer ensemble ?</a>
   </div>
 </header>
@@ -89,26 +89,27 @@
 
 <section id="experience" class="container">
   <h2><span>Expériences</span></h2>
-  <div class="col-md-4">
-    <div class="exp-card h-100">
-      <h3>Stagiaire en développement d’applications numériques</h3>
-      <p><strong>ANDE (Agence Nationale de Digitalisation de l'Etat)</strong></p>
-      <p class="exp-meta">
-      Sept. 2025 – Janv. 2026 · Guinée · Sur site
-      </p>
-      <p class="exp-date">Stage académique</p>
-     <ul class="exp-list">
-      <li>Analyse des besoins fonctionnels et techniques</li>
-      <li>Développement et intégration de fonctionnalités</li>
-      <li>Tests et assurance qualité</li>
-      <li>Documentation technique et utilisateur</li>
-      <li>Collaboration avec les équipes projet</li>
-      <li>Correction de bugs et optimisation</li>
-    </ul>
-
-    <p class="exp-tools">
-      <strong>Technologies :</strong> Android Studio, Flutter
-    </p>
+  <div class="row g-4 mb-4">
+    <div class="col-12 col-lg-6">
+      <article class="exp-card h-100 p-4 rounded-4">
+        <h3>Développement backend et tests web</h3>
+        <p><strong>Stage coop à l’ANDE</strong> · Mai à août 2026 · Conakry</p>
+        <ul>
+          <li>J’ai contribué au développement de fonctionnalités côté serveur pour les plateformes numériques de l’agence.</li>
+          <li>J’ai reproduit des parcours utilisateurs et comparé les résultats observés au comportement attendu pour repérer les anomalies.</li>
+          <li>J’ai participé au suivi technique et aux échanges sur les besoins des projets avec les équipes et leurs partenaires.</li>
+        </ul>
+      </article>
+    </div>
+    <div class="col-12 col-lg-6">
+      <article class="exp-card h-100 p-4 rounded-4">
+        <h3>Conception et tests d’une application mobile</h3>
+        <p><strong>Stage coop à l’ANDE</strong> · Septembre 2025 à janvier 2026 · Conakry</p>
+        <ul>
+          <li>J’ai contribué en équipe aux parcours de publication d’un trajet et de réservation d’une place dans une application de covoiturage.</li>
+          <li>J’ai participé à l’analyse des besoins, aux tests fonctionnels et à la documentation technique.</li>
+        </ul>
+      </article>
     </div>
   </div>
   <div class="row g-4">
@@ -133,33 +134,36 @@
   </div>
 </section>
 
-<section id="stack" class="container py-5 text-center">
-  <h2 class="mb-4">Mes<span> Stack techniques</span></h2>
-  <div class="row g-3 justify-content-center">
-    <div class="col-4 col-sm-3 col-md-2">
-      <div class="skill-card p-3">
-        <img src="images/html.jpeg" alt="HTML" class="img-fluid">
-      </div>
+<section id="stack" class="container py-5" aria-labelledby="stack-title">
+  <h2 id="stack-title" class="mb-4">Ma <span>stack technique</span></h2>
+  <div class="row g-3">
+    <div class="col-12 col-md-6">
+      <article class="exp-card h-100 p-4 rounded-4">
+        <h3>Front-end web</h3>
+        <p><strong>HTML, CSS, JavaScript, Bootstrap, React</strong></p>
+        <p class="mb-0">Portfolio web et tableau de bord bilingue FoodBoard (Recharts, i18next).</p>
+      </article>
     </div>
-    <div class="col-4 col-sm-3 col-md-2">
-      <div class="skill-card p-3">
-        <img src="images/css.png" alt="CSS" class="img-fluid">
-      </div>
+    <div class="col-12 col-md-6">
+      <article class="exp-card h-100 p-4 rounded-4">
+        <h3>Backend et bases de données</h3>
+        <p><strong>Java, JDBC, SQL, PostgreSQL</strong></p>
+        <p class="mb-0">Modélisation des données et intégration Java dans le projet universitaire e-Hôtels. Python utilisé en cours.</p>
+      </article>
     </div>
-    <div class="col-4 col-sm-3 col-md-2">
-      <div class="skill-card p-3">
-        <img src="images/js.jpg" alt="JavaScript" class="img-fluid">
-      </div>
+    <div class="col-12 col-md-6">
+      <article class="exp-card h-100 p-4 rounded-4">
+        <h3>Développement mobile</h3>
+        <p><strong>Flutter, Dart, SQLite (Floor)</strong></p>
+        <p class="mb-0">Application uPlanner, avec gestion de tâches et sous-tâches et stockage local.</p>
+      </article>
     </div>
-    <div class="col-4 col-sm-3 col-md-2">
-      <div class="skill-card p-3">
-        <img src="images/java.png" alt="Java" class="img-fluid">
-      </div>
-    </div>
-    <div class="col-4 col-sm-3 col-md-2">
-      <div class="skill-card p-3">
-        <img src="images/python.jpeg" alt="Python" class="img-fluid">
-      </div>
+    <div class="col-12 col-md-6">
+      <article class="exp-card h-100 p-4 rounded-4">
+        <h3>Outils et qualité</h3>
+        <p><strong>Git, GitHub, Docker</strong></p>
+        <p class="mb-0">Tests fonctionnels, vérification des parcours utilisateurs et documentation technique.</p>
+      </article>
     </div>
   </div>
 </section>
@@ -177,8 +181,8 @@
     <div class="project-grid">
       <article class="project-tile">
         <p class="project-tag">Stage</p>
-        <h4>Pages web statiques</h4>
-        <p>Contribution à la réalisation de pages web statiques dans le cadre de mon stage.</p>
+        <h4>Dialog Gov</h4>
+        <p>J’ai contribué au développement des interfaces web du projet pendant mon stage.</p>
       </article>
       <article class="project-tile">
         <p class="project-tag">Stage à l’ANDE</p>
