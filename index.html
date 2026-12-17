@@ -7,6 +7,27 @@
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
   <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css" />
+
+  <style>
+    .portfolio-projects { scroll-margin-top: 7rem; }
+    .portfolio-projects .project-intro { max-width: 40rem; margin: 0 auto 1.5rem; color: #d5dce8; }
+    .portfolio-projects .project-nav { display: flex; flex-wrap: wrap; justify-content: center; gap: .65rem; margin-bottom: 2.5rem; }
+    .portfolio-projects .project-nav a { color: #b9dfff; border: 1px solid #547698; padding: .45rem .8rem; border-radius: 2rem; text-decoration: none; }
+    .portfolio-projects a:focus-visible { outline: 2px solid #a9d8ff; outline-offset: 4px; }
+    .portfolio-projects #case-studies { display: block; scroll-margin-top: 8rem; }
+    .portfolio-projects .project-group { scroll-margin-top: 8rem; margin-bottom: 2.5rem; }
+    .portfolio-projects .project-group h3 { color: var(--blue-light, #7fc8ff); font-size: 1.45rem; margin: 0 0 1rem; }
+    .portfolio-projects .project-grid { display: grid; grid-template-columns: minmax(0,1fr); gap: 1rem; }
+    .portfolio-projects .project-tile { background: #132238; border: 1px solid #33506a; border-radius: 1rem; padding: 1.1rem; overflow-wrap: anywhere; }
+    .portfolio-projects .project-tile .project-thumb { float: right; width: 3.5rem; height: 3.5rem; object-fit: contain; margin: 0 0 .55rem .8rem; border-radius: .5rem; }
+    .portfolio-projects .project-tile h4 { font-size: 1.15rem; margin: .55rem 0; }
+    .portfolio-projects .project-tile p { color: #dce6f1; margin: 0 0 .6rem; }
+    .portfolio-projects .project-tile a { color: #a7d8ff; }
+    .portfolio-projects .project-tile .project-tag { display: inline-block; color: #c7e4fa; background: #233b55; border-radius: 1rem; padding: .15rem .55rem; font-size: .85rem; margin-bottom: 0; }
+    .portfolio-projects .project-tile .project-tag--plan { color: #ffedc4; background: #4b3822; }
+    @media (min-width: 700px) { .portfolio-projects .project-grid { grid-template-columns: repeat(2,minmax(0,1fr)); } }
+    @media (max-width: 767px) { .navbar .navbar-nav { flex-wrap: wrap; gap: .25rem .75rem !important; } .navbar .navbar-nav .nav-link { padding: .2rem 0; font-size: .93rem; } }
+  </style>
 </head>
 <body>
   <nav class="navbar navbar-expand-lg navbar-dark px-4 py-3 fixed-top">
@@ -20,7 +41,6 @@
       <li class="nav-item"><a class="nav-link" href="#experience">Expérience</a></li>
       <li class="nav-item"><a class="nav-link" href="#stack">Stack</a></li>
       <li class="nav-item"><a class="nav-link" href="#projects">Projets</a></li>
-      <li class="nav-item"><a class="nav-link" href="#case-studies">Études de cas</a></li>
       <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
     </ul>
   </div>
@@ -144,84 +164,103 @@
   </div>
 </section>
 
-<section id="projects" class="container">
-  <h2 class="text-center mb-5">Mes<span> projets</span></h2>
-  <div class="row g-4">
-    
-    <div class="col-md-6">
-  <div class="project-hover-card">
-    <img src="images/logo_N.png" alt="NotchCo" class="img-fluid" style="max-height: 180px; object-fit: contain;">
-    <div class="overlay">
-      <h3>NotchCo</h3>
-      <p>Site de vente de stylo accessible.</p>
-      <a href="https://github.com/Notch-Co/notch-co.github.io" class="btn btn-outline-light">Voir le projet</a>
+<section id="projects" class="container portfolio-projects" aria-labelledby="portfolio-projects-title">
+  <h2 id="portfolio-projects-title" class="text-center mb-3">Mes <span>projets</span></h2>
+  <p class="project-intro text-center">Ce que j’ai réalisé en stage, à l’université et de mon côté, ainsi que mes idées en préparation.</p>
+  <nav class="project-nav" aria-label="Catégories de projets">
+    <a href="#projets-stage">Projets de stage</a>
+    <a href="#projets-universitaires">Projets universitaires</a>
+    <a href="#projets-personnels">Projets personnels</a>
+  </nav>
+  <div id="projets-stage" class="project-group" role="region" aria-labelledby="projets-stage-titre">
+    <h3 id="projets-stage-titre">Projets de stage</h3>
+    <div class="project-grid">
+      <article class="project-tile">
+        <p class="project-tag">Stage</p>
+        <h4>Pages web statiques</h4>
+        <p>Contribution à la réalisation de pages web statiques dans le cadre de mon stage.</p>
+      </article>
+      <article class="project-tile">
+        <p class="project-tag">Stage à l’ANDE</p>
+        <h4>Application mobile de covoiturage</h4>
+        <p>Contribution aux parcours de publication et de réservation de trajets, ainsi qu’à l’analyse des besoins et aux tests.</p>
+      </article>
     </div>
   </div>
-</div>
-
-
-    <div class="col-md-6">
-      <div class="project-hover-card">
-        <img src="images/logo_XPC.png" alt="X-PC" class="img-fluid">
-        <div class="overlay">
-          <h3>X-PC</h3>
-          <p>Application Android de vente de PC.</p>
-          <a href="https://github.com/uOttawa-2024-2025-seg2505-projet/groupe-37.git" class="btn btn-outline-light" target="_blank">Voir le code</a>
-        </div>
-      </div>
-    </div>
-
-  </div>
-</section>
-<section id="case-studies" class="container">
-  <h2 class="text-center mb-5"><span>Études de cas</span></h2>
-  <div class="row g-4">
-   <div class="col-md-6 col-lg-3">
-      <div class="project-hover-card">
-        <img src="images/logoM.png" alt="MadriBraids" class="img-fluid" style="max-height: 180px; object-fit: contain;">
-        <div class="overlay">
-          <h3>Design 1 : Site de services</h3>
-          <p>Salon de coiffure africain avec prise de rendez-vous.<br>Terminé le 08/06/2025.</p>
-          <a href="https://madribraids.netlify.app/" class="btn btn-outline-light" target="_blank">Voir le site</a>
-        </div>
-      </div>
-    </div>
-    <div class="col-md-6 col-lg-3">
-      <div class="project-hover-card">
-        <img src="images/logo.jpg" alt="MemoTrip" class="img-fluid" style="max-height: 180px; object-fit: contain;">
-        <div class="overlay">
-          <h3>Design 2 : Site de Jeu </h3>
-          <p>Plateforme d’aide à la mémoire avec interface claire et moderne. Réalisée dans un cadre académique.</p>
-          <a href="https://memotripp.netlify.app/" class="btn btn-outline-light" target="_blank">Voir le site</a>
-        </div>
-      </div>
-  </div>
-
-    
-
-    <div class="col-md-6 col-lg-3">
-  <div class="project-hover-card">
-    <img src="images/logoN.png" alt="Naturium" class="img-fluid" style="max-height: 180px; object-fit: contain;">
-    <div class="overlay">
-      <h3>Design 3 : Site e-commerce</h3>
-      <p>Un site fictif de vente de produits naturels conçu avec une interface sobre et intuitive.</p>
-      <a href="https://naturium.netlify.app/" class="btn btn-outline-light" target="_blank">Voir le site</a>
-    </div>
-  </div>
-</div>
-
-   <!-- Étude de cas 4 : FoodBoard -->
-<div class="col-md-6 col-lg-3">
-  <div class="project-hover-card">
-    <img src="images/logoF.png" alt="FoodBoard" class="img-fluid" style="max-height: 180px; object-fit: contain;">
-    <div class="overlay">
-      <h3>Design 4 : Tableau de bord interactif</h3>
-      <p>Visualisation interactive des prix alimentaires (riz et poisson), incluant conversions et filtres, développé avec Recharts.</p>
-      <a href="https://foodboardb.netlify.app/" class="btn btn-outline-light" target="_blank">Voir le projet</a>
+  <div id="projets-universitaires" class="project-group" role="region" aria-labelledby="projets-universitaires-titre">
+    <span id="case-studies" aria-hidden="true"></span>
+    <h3 id="projets-universitaires-titre">Projets universitaires</h3>
+    <div class="project-grid">
+      <article class="project-tile">
+        <p class="project-tag">Java · JDBC · PostgreSQL</p>
+        <h4>e-Hôtels</h4>
+        <p>Modélisation de la base de données d’une application de réservation hôtelière et contribution à son intégration au backend Java.</p>
+      </article>
+      <article class="project-tile">
+        <img class="project-thumb" src="images/logoF.png" alt="" width="56" height="56" loading="lazy">
+        <p class="project-tag">React · Recharts · i18next</p>
+        <h4>FoodBoard</h4>
+        <p>Tableau de bord bilingue pour visualiser l’évolution de prix alimentaires sur des données de démonstration, avec filtres et conversions d’unités et de devises.</p>
+        <a href="https://foodboardb.netlify.app/" aria-label="Voir la démo : FoodBoard">Voir la démo</a>
+      </article>
+      <article class="project-tile">
+        <p class="project-tag">Flutter · Dart · SQLite</p>
+        <h4>uPlanner</h4>
+        <p>Application mobile de gestion de tâches et sous-tâches, avec stockage local via Floor.</p>
+        <a href="https://github.com/Mhyoula/uPlanner_todo_app" aria-label="Voir le dépôt : uPlanner">Voir le dépôt</a>
+      </article>
+      <article class="project-tile">
+        <img class="project-thumb" src="images/logo_XPC.png" alt="" width="56" height="56" loading="lazy">
+        <p class="project-tag">Application Android</p>
+        <h4>X-PC</h4>
+        <p>Projet en équipe : application Android de vente de PC.</p>
+        <a href="https://github.com/uOttawa-2024-2025-seg2505-projet/groupe-37" aria-label="Voir le dépôt : X-PC">Voir le dépôt</a>
+      </article>
+      <article class="project-tile">
+        <img class="project-thumb" src="images/logo_N.png" alt="" width="56" height="56" loading="lazy">
+        <p class="project-tag">Projet d’équipe</p>
+        <h4>NotchCo</h4>
+        <p>Site web de vente de stylos.</p>
+        <a href="https://github.com/Notch-Co/notch-co.github.io" aria-label="Voir le projet : NotchCo">Voir le projet</a>
+      </article>
+      <article class="project-tile">
+        <img class="project-thumb" src="images/logoM.png" alt="" width="56" height="56" loading="lazy">
+        <p class="project-tag">Étude de cas en design</p>
+        <h4>Madri Braids</h4>
+        <p>Prototype de site de services avec un parcours de prise de rendez-vous pour un salon de coiffure.</p>
+        <a href="https://madribraids.netlify.app/" aria-label="Voir la démo : Madri Braids">Voir la démo</a>
+      </article>
+      <article class="project-tile">
+        <img class="project-thumb" src="images/logo.jpg" alt="" width="56" height="56" loading="lazy">
+        <p class="project-tag">Étude de cas en design</p>
+        <h4>MemoTrip</h4>
+        <p>Jeu web conçu pour exercer la mémoire.</p>
+        <a href="https://memotripp.netlify.app/" aria-label="Voir la démo : MemoTrip">Voir la démo</a>
+      </article>
+      <article class="project-tile">
+        <img class="project-thumb" src="images/logoN.png" alt="" width="56" height="56" loading="lazy">
+        <p class="project-tag">Étude de cas en design</p>
+        <h4>Naturium</h4>
+        <p>Prototype de boutique en ligne fictive de produits naturels.</p>
+        <a href="https://naturium.netlify.app/" aria-label="Voir la démo : Naturium">Voir la démo</a>
+      </article>
     </div>
   </div>
-</div>
-
+  <div id="projets-personnels" class="project-group" role="region" aria-labelledby="projets-personnels-titre">
+    <h3 id="projets-personnels-titre">Projets personnels</h3>
+    <div class="project-grid">
+      <article class="project-tile">
+        <p class="project-tag">En ligne</p>
+        <h4>Portfolio web</h4>
+        <p>Ce site présente mes projets et mes études de cas. Il est construit en HTML et CSS avec Bootstrap.</p>
+      </article>
+      <article class="project-tile">
+        <p class="project-tag project-tag--plan">En préparation</p>
+        <h4>Mini e-Hôtels</h4>
+        <p>Plan : publier une interface React présentant trois chambres fictives, puis connecter la réservation à un serveur Java et à une base PostgreSQL. Aucune réservation réelle ni paiement.</p>
+      </article>
+    </div>
+  </div>
 </section>
 
 <section id="cv" class="cv-section text-center">
